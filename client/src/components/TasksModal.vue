@@ -397,7 +397,7 @@ label {
 }
 
 .task-add-btn {
-  padding: 0.75rem 1.75rem;
+  padding: 12px 24px;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
   border: none;
@@ -442,7 +442,7 @@ label {
   background: white;
   border: 2px solid #e2e8f0;
   border-radius: 10px;
-  padding: 1rem 1.25rem;
+  padding: 16px;
   transition: all 0.2s ease;
 }
 
@@ -538,7 +538,7 @@ label {
   font-size: 0.688rem;
   font-weight: 600;
   text-transform: uppercase;
-  padding: 0.25rem 0.625rem;
+  padding: 4px 8px;
   border-radius: 4px;
   letter-spacing: 0.025em;
 }
@@ -573,7 +573,7 @@ label {
 .status-badge {
   font-size: 0.75rem;
   font-weight: 600;
-  padding: 0.25rem 0.625rem;
+  padding: 4px 8px;
   border-radius: 4px;
   margin-left: auto;
 }

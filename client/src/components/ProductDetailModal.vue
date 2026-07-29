@@ -199,7 +199,7 @@ const getStockBadgeClass = (stockLevel) => {
 .product-header {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 16px;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #e2e8f0;
   margin-bottom: 2rem;
@@ -295,7 +295,7 @@ const getStockBadgeClass = (stockLevel) => {
 }
 
 .btn-secondary {
-  padding: 0.625rem 1.25rem;
+  padding: 8px 16px;
   background: #f1f5f9;
   border: 1px solid #e2e8f0;
   border-radius: 8px;

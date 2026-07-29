@@ -243,7 +243,7 @@ const getSummaryCardClass = () => {
 .item-header {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 16px;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #e2e8f0;
   margin-bottom: 1.5rem;
@@ -323,7 +323,7 @@ const getSummaryCardClass = () => {
 }
 
 .summary-card {
-  padding: 1.25rem;
+  padding: 24px;
   border-radius: 10px;
   border: 2px solid;
 }
@@ -410,7 +410,7 @@ const getSummaryCardClass = () => {
 }
 
 .btn-secondary {
-  padding: 0.625rem 1.25rem;
+  padding: 8px 16px;
   background: #f1f5f9;
   border: 1px solid #e2e8f0;
   border-radius: 8px;

@@ -731,7 +731,7 @@ export default {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
+  margin-bottom: 32px;
 }
 
 .header-meta {
@@ -740,33 +740,34 @@ export default {
 }
 
 .kpi-section {
-  margin-bottom: 1.5rem;
+  margin-bottom: 32px;
 }
 
 .section-title {
-  font-size: 1rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #475569;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  margin-bottom: 1rem;
+  margin-bottom: 16px;
 }
 
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
+  gap: 16px;
 }
 
 .kpi-card {
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
-  padding: 1rem;
+  padding: 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
 }
 
 .kpi-header {
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
 }
 
 .kpi-label {
@@ -781,14 +782,14 @@ export default {
   font-size: 2rem;
   font-weight: 700;
   color: #0f172a;
-  margin-bottom: 0.5rem;
+  margin-bottom: 8px;
   letter-spacing: -0.025em;
 }
 
 .kpi-goal {
   font-size: 0.813rem;
   color: #64748b;
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
 }
 
 .kpi-progress-bar {
@@ -813,8 +814,8 @@ export default {
 .charts-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
+  gap: 24px;
+  margin-bottom: 32px;
 }
 
 .chart-card.full-width {
@@ -822,7 +823,7 @@ export default {
 }
 
 .chart-content {
-  padding: 1rem;
+  padding: 16px;
 }
 
 .donut-chart {
@@ -861,9 +862,9 @@ export default {
 .order-health-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
+  gap: 24px;
   align-items: center;
-  padding: 1rem;
+  padding: 16px;
   min-height: 240px;
 }
 
@@ -872,8 +873,8 @@ export default {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
-  padding: 0 1rem;
+  gap: 16px;
+  padding: 0 16px;
 }
 
 .donut-svg-compact {
@@ -956,14 +957,14 @@ export default {
 .horizontal-bar-chart {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
-  padding: 0 1rem;
+  gap: 24px;
+  padding: 0 16px;
 }
 
 .h-bar-item {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 16px;
 }
 
 .h-bar-label {

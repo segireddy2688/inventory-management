@@ -251,7 +251,7 @@ const close = () => {
 }
 
 .cost-item {
-  padding: 1.25rem;
+  padding: 24px;
   border-radius: 10px;
   border: 2px solid;
 }
@@ -344,7 +344,7 @@ const close = () => {
 }
 
 .btn-secondary {
-  padding: 0.625rem 1.25rem;
+  padding: 8px 16px;
   background: #f1f5f9;
   border: 1px solid #e2e8f0;
   border-radius: 8px;
