@@ -226,11 +226,11 @@ export default {
 
 <style scoped>
 .page-header {
-  margin-bottom: 1.5rem;
+  margin-bottom: 32px;
 }
 
 .page-header h2 {
-  margin-bottom: 0.25rem;
+  margin-bottom: 4px;
 }
 
 .page-header p {
@@ -238,20 +238,22 @@ export default {
   font-size: 0.875rem;
 }
 
+.card {
+  padding: 0;
+}
+
 .card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.5rem;
-  padding: 1.25rem 1.5rem;
+  gap: 24px;
+  padding: 24px;
+  margin-bottom: 0;
   border-bottom: 1px solid #e2e8f0;
 }
 
-.card-title {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #0f172a;
-  margin: 0;
+.table-container {
+  padding: 0 24px 24px;
 }
 
 .search-box {
@@ -272,7 +274,7 @@ export default {
 
 .search-input {
   width: 100%;
-  padding: 0.5rem 2.5rem 0.5rem 2.5rem;
+  padding: 8px 40px;
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   font-size: 0.875rem;
